@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "30RuDVLs/N4XjiVJRAqTMjV7pbSxut5ZVkbMVKy6GlJ6eGdqosca0nhyGIvcVonHiTIjbCCCH50Ad725uKY/3A==",
+  "success": true,
+  "projectFilePath": "C:\\projects\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Eyad Mohamed\\.nuget\\packages\\fscheck\\3.3.2\\fscheck.3.3.2.nupkg.sha512",
+    "C:\\Users\\Eyad Mohamed\\.nuget\\packages\\fsharp.core\\5.0.2\\fsharp.core.5.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
